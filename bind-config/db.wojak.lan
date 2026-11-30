@@ -9,7 +9,7 @@
 ; który przechowuje odpowiedzi w swojej pamięci podręcznej.
 $TTL 300
 @   IN  SOA ns1.wojak.lan. admin.wojak.lan. (
-            2026112901 ; Serial
+            2026113001 ; Serial
             3600       ; Refresh
             600        ; Retry
             604800     ; Expire
@@ -31,6 +31,3 @@ gitlab      IN  A       192.168.56.56
 ; Portal firmowy (test kontroli SOA w pull requeście)
 www         IN  A       192.168.56.54
 www-test    IN  A       192.168.56.53
-;
-; Nowa nazwa usługi na PROD (ścieżka zmiany DNS, Część 5)
-nowy        IN  A       192.168.56.54
